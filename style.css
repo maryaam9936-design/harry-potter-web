@@ -1,6 +1,80 @@
-. {
+html{
     margin: 0%;
     padding: 0%;
     box-sizing: border-box;
     scroll-behavior: smooth;
 }
+
+body{
+    background-color: #100e0c;
+    color: #f5f0e6;
+}
+
+h1, h2, h3{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+section{
+    padding: 80px;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+header{
+    background-color: #181410;
+    padding: 20px;
+    top: 0%;
+    border-bottom: 3px solid #8d713c;
+}
+
+#home{
+    display: flex;
+    align-items: center;
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.8)), url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1600");
+    min-height: 90vh;
+    background-size: cover;
+    background-position: center;
+}
+
+#home h1{
+    font-size: 65px;
+}
+
+#letter{
+    background-color: #24201c;
+    padding: 60px 20px;
+}
+
+#letter h2{
+    color: #d4af55;
+}
+
+#letter button{
+    background-color: #b18b42;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    margin: 20px;
+}
+#letter-content{
+    display: none;
+    background-color: #e9d6a5;
+    color: #382b1b;
+    max-width: 500px;
+    margin: 20px;
+    padding: 30px;
+    text-align: left;
+    line-height: 1.5;
+    border: 4px double #98763c;
+}
+
+#letter-content h2, #letter-content h3{
+    text-align: center;
+    color: #65451e;
+}
+
+
+
